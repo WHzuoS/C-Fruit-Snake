@@ -184,13 +184,13 @@ void menu(){
       gameOver = gm.gameOver;
     }
   }else{ // Error trap
-    cout << "Invalid Choice, please get out your disturbing me.";
+    cout << "Invalid choice. Enter 'play' to start the game." << endl;
     return;
   }
 
   void(system("clear")); // clears the screen
 
   // Ending message
-  cout << "Game Over! Wow ur trash, here's your final score: " << gm.score << endl;
+  cout << "Game Over! Final score: " << gm.score << endl;
   return;
 }
